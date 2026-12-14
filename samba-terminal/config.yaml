@@ -1,0 +1,37 @@
+name: SAMBA Terminal
+version: "0.1.0"
+slug: samba-terminal
+description: SAMBA console on the screen output of the SAMBA box, behind SAMBA login
+url: https://github.com/SAMBA-Smart-Asset-Management/samba-terminal
+arch:
+  - amd64
+startup: services
+boot: auto
+init: false
+stdin: true
+hassio_api: true
+hassio_role: admin
+
+# The consoles the screen shows. The Supervisor hides them from add-ons with protection mode on,
+# so this list alone is not enough: see below.
+devices:
+  - /dev/tty1
+  - /dev/tty2
+  - /dev/tty3
+  - /dev/tty4
+  - /dev/tty5
+  - /dev/tty6
+
+# Full access with protection mode OFF, and left off: only then does the add-on get tty1 to tty6.
+# It also sets up cmdline.txt by itself (switches off the host's own console programs), which
+# needs SYS_ADMIN and AppArmor off to mount the boot partition. Per site: protection off, restart
+# the add-on (it updates cmdline.txt), reboot the host. Decision for the release: dev-ops#96.
+full_access: true
+privileged:
+  - SYS_ADMIN
+apparmor: false
+
+# No users or passwords here: this file is published in the public samba-addon-repo.
+options: {}
+schema: {}
+image: ghcr.io/samba-smart-asset-management/samba-terminal
