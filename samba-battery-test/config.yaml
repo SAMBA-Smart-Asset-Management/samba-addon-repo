@@ -1,5 +1,5 @@
 name: SAMBA Batterijtest
-version: "0.2.2"
+version: "0.3.0"
 slug: samba-battery-test
 url: https://github.com/SAMBA-Smart-Asset-Management/samba-battery-test
 description: Functionele en normtest van de batterij, met dashboard, noodstop en rapport
@@ -30,6 +30,7 @@ options:
   cyclus_aantal: 1
   cyclus_rust_min: 15
   vlaggen: []
+  overslaan: []
 schema:
   site: str
   adres: str?
@@ -56,5 +57,7 @@ schema:
   gegarandeerde_capaciteit_kwh: float?
   gegarandeerd_rendement: float?
   vlaggen:
+    - str
+  overslaan:
     - str
 image: ghcr.io/samba-smart-asset-management/samba-battery-test
