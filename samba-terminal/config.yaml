@@ -1,5 +1,5 @@
 name: SAMBA Terminal
-version: "0.1.0"
+version: "0.1.1"
 slug: samba-terminal
 description: SAMBA console on the screen output of the SAMBA box, behind SAMBA login
 url: https://github.com/SAMBA-Smart-Asset-Management/samba-terminal
