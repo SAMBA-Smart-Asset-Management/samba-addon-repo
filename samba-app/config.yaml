@@ -1,6 +1,6 @@
 name: SAMBA App
 
-version: "2.73.5"
+version: "2.73.6"
 slug: samba-app
 description: SAMBA Energy Management Dashboard
 url: https://github.com/SAMBA-Smart-Asset-Management/samba-frontend
