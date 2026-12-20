@@ -1,5 +1,5 @@
 name: SAMBA Batterijtest
-version: "0.4.3"
+version: "0.4.4"
 slug: samba-battery-test
 url: https://github.com/SAMBA-Smart-Asset-Management/samba-battery-test
 description: Functionele en normtest van de batterij, met dashboard, noodstop en rapport
