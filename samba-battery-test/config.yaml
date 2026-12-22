@@ -1,5 +1,5 @@
 name: SAMBA Batterijtest
-version: "0.5.5"
+version: "0.5.6"
 slug: samba-battery-test
 url: https://github.com/SAMBA-Smart-Asset-Management/samba-battery-test
 description: Functionele en normtest van de batterij, met dashboard, noodstop en rapport
@@ -57,6 +57,9 @@ schema:
   cyclus_vermogen_kw: float?
   gegarandeerde_capaciteit_kwh: float?
   gegarandeerd_rendement: float?
+  marge_aansluiting_pct: int(0,50)?
+  omvormer_entiteit: str?
+  kastmeter_entiteit: str?
   vlaggen:
     - str
   overslaan:
