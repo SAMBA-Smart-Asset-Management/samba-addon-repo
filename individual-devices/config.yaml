@@ -1,0 +1,22 @@
+name: Samba Individual Devices
+version: "0.7.0"
+slug: individual-devices
+description: Per-device energy tracking, attribution and smart control for SAMBA
+url: https://github.com/SAMBA-Smart-Asset-Management/samba-individual-devices
+arch:
+  - amd64
+startup: application
+boot: auto
+init: false
+hassio_api: true
+homeassistant_api: true
+# Required for POST http://supervisor/core/restart in run.sh. Without it the
+# Supervisor answers 403 and the freshly deployed integration never loads.
+hassio_role: manager
+
+options: {}
+schema: {}
+
+map:
+  - config:rw
+image: ghcr.io/samba-smart-asset-management/individual-devices
