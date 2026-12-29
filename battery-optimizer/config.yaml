@@ -1,5 +1,5 @@
 name: Battery Optimizer
-version: "1.37.2"
+version: "1.37.4"
 slug: battery-optimizer
 description: Optimizes battery charge/discharge schedule based on energy prices and forecasts
 url: https://github.com/andy-moore-energy/scheduler
@@ -22,11 +22,15 @@ options:
   # services); this add-on reads it from there (sensor.sb_battery).
   # Observe-only when off: the plan is made and published, the battery not steered.
   control_enabled: true
+  # The buffer reserve refills from the grid by itself, whatever Netladen says (Leon,
+  # 29 Dec 2026). Off only for a site that may not take the reserve from the grid.
+  reserve_refill_from_grid: true
   # Grid charging / discharging are the app's choice (Batterij → Control,
   # Kostenoptimalisatie or Zelfconsumptie), kept by the add-on in bo_ui_controls.
 
 schema:
   control_enabled: bool
+  reserve_refill_from_grid: bool?
 
   # Only for sites without SAMBA Battery; with it these come from sensor.sb_battery
   # and stay empty here (HA lists them under unused optional options).
